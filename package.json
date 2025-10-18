@@ -1,0 +1,31 @@
+{
+    "name": "product-management-api",
+    "version": "1.0.0",
+    "description": "product management api",
+    "keywords": [
+        "product-management-api",
+        "e-commerce"
+    ],
+    "license": "MIT",
+    "author": "Krishna",
+    "type": "commonjs",
+    "main": "server.js",
+    "scripts": {
+        "start": "nodemon server"
+    },
+    "dependencies": {
+        "@dotenvx/dotenvx": "^1.48.4",
+        "bcrypt": "^6.0.0",
+        "cors": "^2.8.5",
+        "express": "^5.1.0",
+        "express-session": "^1.18.2",
+        "joi": "^18.0.0",
+        "jsonwebtoken": "^9.0.2",
+        "mongoose": "^8.17.0",
+        "multer": "^2.0.2",
+        "nodemailer": "^7.0.5",
+        "nodemon": "^3.1.10",
+        "passport": "^0.7.0",
+        "passport-jwt": "^4.0.1"
+    }
+}
